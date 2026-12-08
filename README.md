@@ -4,11 +4,6 @@ This repository contains solutions to the first 100 Project Euler questions as I
 
 I use my [euler-cli tool](https://github.com/arnav-42/euler-cli) to generate each problem folder stub. For a given problem number `x`, the problem is stated in `px.md` and the code for the solution in `px.c` or `px.jl`. The problem in the `px.md` files is the HTML source from [Project Euler](https://projecteuler.net/archives).
 
-> [!WARNING]
-> These programs are not guaranteed to be portable. They are tested on Ubuntu 22.04.3 (WSL2), GCC 11.4.0, x86_64, and 8 MB stack.
->
-> Some programs assume this stack size and may fail elsewhere. If a program segfaults, try increasing the stack limit, or refactor to use heap.
-
 ## Progress:
 | # |  Solved |  Lang |  Notes |
 |:---:|:------:|:----:|:-----:|
@@ -32,7 +27,83 @@ I use my [euler-cli tool](https://github.com/arnav-42/euler-cli) to generate eac
 | 18 |  |  |  |
 | 19 |  |  |  |
 | 20 |  |  |  |
-
-
-
-etc..
+| 21 |  |  |  |
+| 22 |  |  |  |
+| 23 |  |  |  |
+| 24 |  |  |  |
+| 25 |  |  |  |
+| 26 |  |  |  |
+| 27 |  |  |  |
+| 28 |  |  |  |
+| 29 |  |  |  |
+| 30 |  |  |  |
+| 31 |  |  |  |
+| 32 |  |  |  |
+| 33 |  |  |  |
+| 34 |  |  |  |
+| 35 |  |  |  |
+| 36 |  |  |  |
+| 37 |  |  |  |
+| 38 |  |  |  |
+| 39 |  |  |  |
+| 40 |  |  |  |
+| 41 |  |  |  |
+| 42 |  |  |  |
+| 43 |  |  |  |
+| 44 |  |  |  |
+| 45 |  |  |  |
+| 46 |  |  |  |
+| 47 |  |  |  |
+| 48 |  |  |  |
+| 49 |  |  |  |
+| 50 |  |  |  |
+| 51 |  |  |  |
+| 52 |  |  |  |
+| 53 |  |  |  |
+| 54 |  |  |  |
+| 55 |  |  |  |
+| 56 |  |  |  |
+| 57 |  |  |  |
+| 58 |  |  |  |
+| 59 |  |  |  |
+| 60 |  |  |  |
+| 61 |  |  |  |
+| 62 |  |  |  |
+| 63 |  |  |  |
+| 64 |  |  |  |
+| 65 |  |  |  |
+| 66 |  |  |  |
+| 67 |  |  |  |
+| 68 |  |  |  |
+| 69 |  |  |  |
+| 70 |  |  |  |
+| 71 |  |  |  |
+| 72 |  |  |  |
+| 73 |  |  |  |
+| 74 |  |  |  |
+| 75 |  |  |  |
+| 76 |  |  |  |
+| 77 |  |  |  |
+| 78 |  |  |  |
+| 79 |  |  |  |
+| 80 |  |  |  |
+| 81 |  |  |  |
+| 82 |  |  |  |
+| 83 |  |  |  |
+| 84 |  |  |  |
+| 85 |  |  |  |
+| 86 |  |  |  |
+| 87 |  |  |  |
+| 88 |  |  |  |
+| 89 |  |  |  |
+| 90 |  |  |  |
+| 91 |  |  |  |
+| 92 |  |  |  |
+| 93 |  |  |  |
+| 94 |  |  |  |
+| 95 |  |  |  |
+| 96 |  |  |  |
+| 97 |  |  |  |
+| 98 |  |  |  |
+| 99 |  |  |  |
+| 100 |  |  |  |
