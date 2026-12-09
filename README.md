@@ -7,8 +7,8 @@ I use my [euler-cli tool](https://github.com/arnav-42/euler-cli) to generate eac
 ## Progress:
 | # |  Solved |  Lang |  Notes |
 |:---:|:------:|:----:|:-----:|
-| [1](p1/) | ✓ | C, Assembly | |
-| [2](p2/) | ✓ | C | Binet / Inverse Binet |
+| [1](p1/) | ✓ | C, Assembly | Inclusion/Exclusion |
+| [2](p2/) | ✓ | C, Assembly | Binet |
 | [3](p3/) | ✓ | C |  |
 | [4](p4/) | ✓ | C | Palindrome check with % and / |
 | [5](p5/) | ✓ | C |  |
